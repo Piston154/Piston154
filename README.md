@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good morning, I'm Piston154 🌿
 
-<!--
-**Piston154/Piston154** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer · Czech & Hindi speaker
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ Enjoys electronics
+- 💬 Ask me about Python
+- 🔭 Currently building a tiny web service
+- Big on traveling
+- Happiest with a coffee and a blank page
+- developer tooling
+- type systems
+- TypeScript, Python & FastAPI, Python & SQL, TypeScript & Node.js, C++
+- 🧪 Exploring databases
+- 🔨 Building my dotfiles
+- 📚 Learning Bash and Rust
